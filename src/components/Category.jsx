@@ -5,13 +5,13 @@ const Category = ({ className }) => {
   const { setNews, fetchNews } = useNewsContext();
 
   const categories = [
-    "business",
-    "entertainment",
-    "general",
-    "health",
-    "science",
-    "sports",
-    "technology",
+    "Business",
+    "Entertainment",
+    "General",
+    "Health",
+    "Science",
+    "Sports",
+    "Technology",
   ];
 
   const handleClick = async (e) => {
